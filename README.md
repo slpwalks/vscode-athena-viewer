@@ -27,4 +27,4 @@
 
 ## Author
 
-Ryo Koizumi `<koizumiryo@gmail.ne.jp>`
+Ryo Koizumi
