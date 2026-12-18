@@ -4,7 +4,7 @@
   "description": "VSCode Athena Viewer",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/Mayu-mic/vscode-athena-viewer"
+    "url": "git+ssh://git@github.com/slpwalks/vscode-athena-viewer"
   },
   "version": "0.0.0",
   "license": "MIT",

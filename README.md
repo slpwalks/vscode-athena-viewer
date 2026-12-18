@@ -9,18 +9,21 @@
 
 ### Install
 
-- [Releases](https://github.com/Mayu-mic/vscode-athena-viewer/releases) より、.vsix ファイルのダウンロードを行なってください。
+- [Releases](https://github.com/slpwalks/vscode-athena-viewer/releases) より、.vsix ファイルのダウンロードを行なってください。
 - 拡張機能右上のメニューより、VSIX からのインストールを選択し、上記ファイルを選択してください。
 
 ### Configuration (初回のみ)
 
-- コマンドパレット(Ctrl+p)より、Amazon Athena: Setup Configurations を実行してください。
-- ダイアログに従って、Profile, Region, Workgroup を設定してください。
+- コマンドパレット（Ctrl+Shift+P、macOS は Cmd+Shift+P）から、次のコマンドを順に実行してください。
+  1. Amazon Athena: Switch Profile
+  2. Amazon Athena: Switch Region
+  3. Amazon Athena: Change Workgroup
+- VS Code を日本語表示にしている場合は、「プロファイルを切り替える」「リージョンを切り替える」「ワークグループを変更する」と表示されます。
 
 ### Run
 
 - SQL ファイルを開くか、もしくはエディタの言語モードを SQL にしてください。
-- コマンドパレットより、Amazon Athena: Run SQL を実行してください。
+- コマンドパレット（Ctrl+Shift+P、macOS は Cmd+Shift+P）から、Amazon Athena: Run SQL を実行してください。
 
 ## Author
 
